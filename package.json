@@ -1,0 +1,29 @@
+{
+  "name": "adso_express_codex",
+  "version": "1.0.0",
+  "description": "Backend sencillo con Express.js para registro e inicio de sesion.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:migrate": "node src/db/migrate.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "Juan Camilo Pabon <jucpabon@nequi.com>",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.10.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  }
+}
